@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1410 690" font-family="Avenir Next, Segoe UI, sans-serif" text-anchor="middle">
+<path d="M460 56L170 626H750Z" fill="#f0a860" fill-opacity=".08" stroke="#f0a860" stroke-width="4" stroke-linejoin="round"/>
+<path d="M460 100V430M170 626L460 430L750 626" stroke="#fbeedb" stroke-width="2.5" stroke-dasharray="8 7" fill="none"/>
+<circle cx="460" cy="430" r="104" fill="#f0a860"/>
+<text x="460" y="424" font-size="31" font-weight="700" fill="#2b1a20">Пряность</text>
+<text x="460" y="457" font-size="23" fill="#2b1a20">и CHOAM</text>
+<rect x="295" y="10" width="330" height="92" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="460" y="50" font-size="29" font-weight="600" fill="#fbeedb">Император</text><text x="460" y="81" font-size="22" fill="#e3d0c0">сила: сардаукары</text>
+<rect x="2" y="588" width="336" height="92" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="170" y="628" font-size="29" font-weight="600" fill="#fbeedb">Великие дома</text><text x="170" y="659" font-size="22" fill="#e3d0c0">сила: союз в Ландсрааде</text>
+<rect x="582" y="588" width="336" height="92" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="750" y="628" font-size="29" font-weight="600" fill="#fbeedb">Гильдия</text><text x="750" y="659" font-size="22" fill="#e3d0c0">сила: все перелёты</text>
+<text x="1190" y="70" font-size="29" font-weight="600" fill="#f0a860">Особняком</text>
+<rect x="1000" y="105" width="380" height="92" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3" stroke-dasharray="9 7"/><text x="1190" y="145" font-size="29" font-weight="600" fill="#fbeedb">Бене Гессерит</text><text x="1190" y="176" font-size="22" fill="#e3d0c0">тайное влияние</text>
+<rect x="1000" y="237" width="380" height="92" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3" stroke-dasharray="9 7"/><text x="1190" y="277" font-size="29" font-weight="600" fill="#fbeedb">Бене Тлейлаксу</text><text x="1190" y="308" font-size="22" fill="#e3d0c0">биология, гхолы</text>
+<rect x="1000" y="369" width="380" height="92" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3" stroke-dasharray="9 7"/><text x="1190" y="409" font-size="29" font-weight="600" fill="#fbeedb">Иксианцы</text><text x="1190" y="440" font-size="22" fill="#e3d0c0">техника на грани запрета</text>
+</svg>

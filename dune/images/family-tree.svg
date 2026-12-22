@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1410 728" font-family="Avenir Next, Segoe UI, sans-serif" text-anchor="middle">
+<path d="M560 88V165" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M850 88V165" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M675 204H735" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M705 204V290M415 290H995M415 290V325M995 290V325" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M530 364H590" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M1110 364H1170" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M560 364V455M125 455H995M125 455V495M705 455V495M995 455V495" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M1110 534H1170" fill="none" stroke="#fbeedb" stroke-width="3"/>
+<path d="M240 364H300" fill="none" stroke="#fbeedb" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M530 534H590" fill="none" stroke="#fbeedb" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M820 534H880" fill="none" stroke="#fbeedb" stroke-width="3" stroke-dasharray="8 7"/>
+<path d="M1140 534V640" fill="none" stroke="#fbeedb" stroke-width="3" stroke-dasharray="8 7"/>
+<rect x="445" y="10" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="560" y="44" font-size="25" font-weight="600" fill="#fbeedb">Старый герцог</text><text x="560" y="71" font-size="20" fill="#e3d0c0">Паулус (в приквелах)</text>
+<rect x="735" y="10" width="230" height="78" rx="8" fill="#3b252b" stroke="#d9655b" stroke-width="3"/><text x="850" y="44" font-size="25" font-weight="600" fill="#fbeedb">Барон Владимир</text><text x="850" y="71" font-size="20" fill="#e3d0c0">Харконнен</text>
+<rect x="445" y="165" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="560" y="199" font-size="25" font-weight="600" fill="#fbeedb">Лето I</text><text x="560" y="226" font-size="20" fill="#e3d0c0">герцог</text>
+<rect x="735" y="165" width="230" height="78" rx="8" fill="#3b252b" stroke="#d9655b" stroke-width="3"/><text x="850" y="199" font-size="25" font-weight="600" fill="#fbeedb">Джессика</text><text x="850" y="226" font-size="20" fill="#e3d0c0">наложница Лето</text>
+<rect x="10" y="325" width="230" height="78" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="125" y="359" font-size="25" font-weight="600" fill="#fbeedb">Ирулан Коррино</text><text x="125" y="386" font-size="20" fill="#e3d0c0">официальная жена</text>
+<rect x="300" y="325" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="415" y="359" font-size="25" font-weight="600" fill="#fbeedb">Пол Муаддиб</text><text x="415" y="386" font-size="20" fill="#e3d0c0">император</text>
+<rect x="590" y="325" width="230" height="78" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="705" y="359" font-size="25" font-weight="600" fill="#fbeedb">Чани</text><text x="705" y="386" font-size="20" fill="#e3d0c0">возлюбленная</text>
+<rect x="880" y="325" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="995" y="359" font-size="25" font-weight="600" fill="#fbeedb">Алия</text><text x="995" y="386" font-size="20" fill="#e3d0c0">сестра Пола</text>
+<rect x="1170" y="325" width="230" height="78" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="1285" y="359" font-size="25" font-weight="600" fill="#fbeedb">???????</text><text x="1285" y="386" font-size="20" fill="#e3d0c0">??????</text>
+<rect x="10" y="495" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="125" y="529" font-size="25" font-weight="600" fill="#fbeedb">Лето</text><text x="125" y="556" font-size="20" fill="#e3d0c0">погиб младенцем</text>
+<rect x="300" y="495" width="230" height="78" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="415" y="529" font-size="25" font-weight="600" fill="#fbeedb">Хви Нори</text><text x="415" y="556" font-size="20" fill="#e3d0c0">невеста Лето II</text>
+<rect x="590" y="495" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="705" y="529" font-size="25" font-weight="600" fill="#fbeedb">Лето II</text><text x="705" y="556" font-size="20" fill="#e3d0c0">бог-император</text>
+<rect x="880" y="495" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="995" y="529" font-size="25" font-weight="600" fill="#fbeedb">Ханима</text><text x="995" y="556" font-size="20" fill="#e3d0c0">близнец Лето II</text>
+<rect x="1170" y="495" width="230" height="78" rx="8" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="1285" y="529" font-size="25" font-weight="600" fill="#fbeedb">Фарад'н</text><text x="1285" y="556" font-size="20" fill="#e3d0c0">из дома Коррино</text>
+<rect x="1025" y="640" width="230" height="78" rx="8" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="1140" y="674" font-size="25" font-weight="600" fill="#fbeedb">Сиона</text><text x="1140" y="701" font-size="20" fill="#e3d0c0">далёкий потомок</text>
+<rect x="12" y="14" width="24" height="20" rx="4" fill="#3b252b" stroke="#f0a860" stroke-width="3"/><text x="50" y="32" font-size="20" fill="#fbeedb" text-anchor="start">Атрейдесы</text>
+<rect x="12" y="48" width="24" height="20" rx="4" fill="#3b252b" stroke="#d9655b" stroke-width="3"/><text x="50" y="66" font-size="20" fill="#fbeedb" text-anchor="start">Харконнены</text>
+<rect x="12" y="82" width="24" height="20" rx="4" fill="#3b252b" stroke="#a89a94" stroke-width="3"/><text x="50" y="100" font-size="20" fill="#fbeedb" text-anchor="start">другие семьи</text>
+<path d="M12 126H36" stroke="#fbeedb" stroke-width="3" stroke-dasharray="8 7"/><text x="50" y="133" font-size="20" fill="#fbeedb" text-anchor="start">формальный союз, помолвка</text><text x="50" y="159" font-size="20" fill="#fbeedb" text-anchor="start">или дальнее родство</text></svg>
